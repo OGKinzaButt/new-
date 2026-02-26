@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #e6e7ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    gap: 25px;
+    margin: 20px 0;
+    justify-content: center;
+}
+
+.icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #e6e7ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+
+    /* Neumorphism shadow */
+    box-shadow: 
+        6px 6px 12px #c5c6cc,
+        -6px -6px 12px #ffffff;
+}
+
+.icon i {
+    font-size: 22px;
+    color: #777;
+    transition: 0.3s;
+}
+
+/* Button press effect */
+.icon:active {
+    box-shadow: 
+        inset 6px 6px 12px #c5c6cc,
+        inset -6px -6px 12px #ffffff;
+}
+
+/* 🔵 Click par colors */
+.row .icon:nth-child(1):active i {
+    color: #1877f2; /* Facebook blue */
+}
+
+.row .icon:nth-child(2):active i {
+    color: #1da1f2; /* Twitter */
+}
+
+.row .icon:nth-child(3):active i {
+    color: #e1306c; /* Instagram */
+}
+
+.row .icon:nth-child(4):active i {
+    color: #0077b5; /* LinkedIn */
+}
+
+.row .icon:nth-child(5):active i {
+    color: #000; /* GitHub */
+}

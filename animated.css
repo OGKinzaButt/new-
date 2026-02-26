@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #c40055, #ff0077);
+}
+
+.login-box {
+    width: 320px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    text-align: left;
+    border-bottom: 3px solid #ff0077;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 5px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+}
+
+/* LOGIN BUTTON */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ff0077;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* hover */
+.btn:hover {
+    background: #e6006b;
+}
+
+/* click effect */
+.btn:active {
+    background: #b80054;
+    transform: scale(0.97);
+}
+
+.social-text {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.twitter {
+    width: 100%;
+    padding: 10px;
+    background: #1da1f2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.facebook {
+    width: 100%;
+    padding: 10px;
+    background: #081d48;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

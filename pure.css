@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #f2b233;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 320px;
+    background: #eee;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.emoji {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+/* stars container */
+.stars {
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+    margin-bottom: 20px;
+}
+
+/* hide radio */
+.stars input {
+    display: none;
+}
+
+/* star look */
+.stars label {
+    font-size: 30px;
+    color: #bbb;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 0 3px;
+}
+
+/* hover effect */
+.stars label:hover,
+.stars label:hover ~ label {
+    color: gold;
+}
+
+/* click (checked) effect */
+.stars input:checked ~ label {
+    color: gold;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    color: #555;
+}
